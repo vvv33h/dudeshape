@@ -1,0 +1,121 @@
+.recommendation{
+    background-color: $white;
+    padding: 130px 100px;
+
+    &__content{
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+        
+    }
+
+    &__text{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        margin-top: 45px;
+    }
+
+    &__title{
+        @include font(56px, 500, 70px,null, null);
+        color: $black;
+        max-width: 520px;
+    }
+
+    &__discription{
+        color: $text-sm;
+        @include font(20px, 400, 32px,null, null);
+       
+    }
+
+    &__img{
+        width: 600px;
+        height: 600px;
+        object-fit: cover;
+    }
+
+    .shop-btn{
+        padding: 16px 32px;
+        display: inline-block;
+        align-self: flex-start;
+        margin-top: 30px;
+    }
+}
+@media (max-width: 1024px) {
+   
+    .recommendation {
+        padding: 80px 20px;
+
+        &__content {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        &__img {
+            width: 100%;
+            max-width: 500px;
+            height: auto;
+            
+        }
+        
+
+        &__title {
+            @include font(42px, null, 56px,null, null);
+            max-width: 100%;
+            
+        }
+    }
+
+    
+}
+
+@media (max-width: 768px) {
+    
+    .recommendation {
+        padding: 60px 15px;
+
+        &__title {
+            @include font(32px, null, 42px,null, null);
+        }
+
+        &__discription {
+            @include font(16px, null, 24px,null, null);
+        }
+
+        &__img {
+            max-width: 100%;
+        }
+    }
+
+    
+}
+
+@media (max-width: 425px) {
+    
+    .recommendation {
+        padding: 40px 10px;
+
+        &__text {
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        &__title {
+            @include font(24px, null, 32px,null, null);
+        }
+
+        &__discription {
+            @include font(14px, null, 20px,null, null);
+        }
+
+        .shop-btn {
+            margin-top: 20px;
+            font-size: 14px;
+            padding: 12px 24px;
+        }
+    }
+
+    
+}
+
+

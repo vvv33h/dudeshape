@@ -1,0 +1,139 @@
+.reviews{
+    background-color: $white;
+    padding: 0px 63px;
+
+    &__btns{
+        margin-top: 15px;
+    }
+
+    &__content{
+        display: flex;
+        justify-content: space-between;
+    }
+
+    &__img{
+        width: 583px;
+        height: 554px;
+        margin-right: 37px;
+        object-fit: cover;
+    }
+
+    &__info{
+        display: flex;
+        flex-direction: column;
+        gap: 49px;
+        margin-left: 18px;
+    }
+
+    &__title{
+        @include font(30px, 500, 40px,null, null);
+        color: $text;
+        padding-bottom: 11px;
+        padding-top: 29px;
+    }
+
+    &__text{
+        @include font(20px, 400, 32px,null, null);
+        margin-right: 80px;
+    }
+    &__star{
+        padding-bottom: 40px;
+    }
+
+    span{
+        color: $accent;
+    }
+
+    &__btn-l{
+        border-radius: 100px;
+        border: 1px solid $accent-light;
+        color: $accent-light;
+        background-color: $white;
+        width: 32px;
+        height: 32px;
+    }
+
+    &__btn-r{
+        border-radius: 100px;
+        border: 1px solid $accent;
+        color: $accent;
+        background-color: $white;
+        width: 32px;
+        height: 32px;
+        margin-left: 11px;
+    }
+}
+@media (max-width: 1024px) {
+    
+    .reviews {
+        padding: 60px 20px;
+
+        &__content {
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        &__img {
+            width: 100%;
+            max-width: 500px;
+            height: auto;
+            margin-right: 0;
+        }
+
+        &__info {
+            margin-left: 0;
+            gap: 40px;
+        }
+    }
+
+}
+
+@media (max-width: 768px) {
+    
+    .reviews {
+        padding: 40px 15px;
+
+        &__title {
+            @include font(24px, null, 32px,null, null);
+        }
+
+        &__text {
+            @include font(16px, null, 24px,null, null);
+        }
+    }
+
+    
+}
+
+@media (max-width: 425px) {
+    
+    .reviews {
+        padding: 30px 10px;
+
+        &__img {
+            height: auto;
+        }
+
+        &__info {
+            gap: 30px;
+        }
+
+        &__title {
+            @include font(20px, null, 28px,null, null);
+            padding-top: 20px;
+            padding-bottom: 10px;
+        }
+
+        &__text {
+            @include font(14px, null, 20px,null, null);
+        }
+
+        &__star {
+            padding-bottom: 20px;
+        }
+    }
+
+    
+}
+
+

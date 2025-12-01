@@ -1,0 +1,8 @@
+@mixin font($size, $weight, $height,$dec,$style,$family:Red_Hat_Display) {
+    font-size: $size;
+    font-weight: $weight;
+    line-height:$height;
+    text-decoration:$dec;
+    font-style:$style;
+    font-family:$family;
+}

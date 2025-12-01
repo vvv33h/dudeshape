@@ -1,0 +1,24 @@
+@font-face{
+    font-family: Red_Hat_Display;
+    src:url(../../font/Red_Hat_Display/RedHatDisplay-VariableFont_wght.ttf);
+}
+*{
+    margin: 0;
+}
+@import 'var';
+@import './mixin';
+.container{
+    max-width: 1440px;
+    margin: 0 auto;
+    
+}
+
+
+@import './blocks/header';
+@import './blocks/main';
+@import './blocks/partners';
+@import './blocks/products';
+@import './blocks/characters';
+@import './blocks/recommendation';
+@import './blocks/footer';
+@import './blocks/reviews';

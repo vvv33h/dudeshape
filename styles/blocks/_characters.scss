@@ -1,0 +1,95 @@
+.characters{
+    background-color: $characters-bg;
+    margin-top: 130px;
+
+    &__content{
+        display: flex;
+        justify-content: space-between;
+        padding: 58px 175px;
+    }
+}
+
+.point{
+  display: flex;
+  flex-direction: column; 
+  align-items: center; 
+  text-align: center;
+
+    &__number{
+        color: $text;@include font(56px, 700, 70px,null, null);
+        border-bottom: 4px solid $text;
+    }
+    &__text{
+        color: $text-sm;
+        @include font(24px, 400, 30px,null, null);
+        padding-top:30px ;
+    }
+}
+@media (max-width: 1024px) {
+    
+    .characters {
+        margin-top: 80px;
+
+        &__content {
+            padding: 40px 20px;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+        }
+    }
+
+   
+    
+}
+
+@media (max-width: 768px) {
+    
+    .characters {
+        margin-top: 60px;
+
+        &__content {
+            padding: 30px 15px;
+            flex-direction: column;
+            gap: 40px;
+        }
+    }
+
+    .point {
+        &__number {
+            @include font(42px, null, 56px,null, null);
+        }
+
+        &__text {
+            @include font(18px, null, 24px,null, null);
+        }
+    }
+
+    
+}
+
+@media (max-width: 425px) {
+   
+    .characters {
+        margin-top: 40px;
+
+        &__content {
+            padding: 30px 10px;
+            gap: 30px;
+        }
+    }
+
+    .point {
+        &__number {
+            @include font(36px, null, 48px,null, null);
+        }
+
+        &__text {
+            @include font(16px, null, 22px,null, null);
+            padding-top: 20px;
+        }
+    }
+
+    
+}
+
+

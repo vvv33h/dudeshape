@@ -1,0 +1,138 @@
+header{
+    background-color: $bg;
+}
+ .nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 100px;
+    &__button{
+        border: none;
+        background-color: $bg;
+        padding: 0px;
+    }
+
+    &__logo p{
+        color: $text;
+        margin-right: 112px;
+        @include font(24px, 700, 30px,underline, italic);
+    }
+
+
+    &__list{
+        display: flex;
+        gap:40px;
+        padding-top: 5px;
+        min-width: 500px;
+
+        li{
+            list-style-type: none;
+
+            a{
+                color: $text;
+                @include font(16px, 400, 20px,none, null);
+
+                 &:hover {
+                     text-decoration: underline; 
+                     }
+            }
+        }
+    }
+ 
+        &__options{
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            margin-left: 37px;
+        }
+        
+
+        &__icons{
+            width: 24px;
+            height: 24px;
+            object-fit: contain;
+        }
+}
+@media (max-width: 1024px) {
+    .container {
+        max-width: 100%;
+        
+    }
+
+    
+    .nav {
+        padding: 30px 20px;
+        flex-wrap: wrap;
+        gap: 20px;
+
+        &__logo p {
+            margin-right: 0;
+        }
+
+        &__list {
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        &__options {
+            margin-left: 0;
+        }
+    }
+
+    
+}
+
+    
+    
+    @media (max-width: 870px) {
+    
+    .nav {
+        padding: 20px 15px;
+
+        &__list {
+            display: none; 
+        }
+
+    }}
+
+@media (max-width: 768px) {
+   
+    .nav {
+        padding: 20px 15px;
+
+        &__list {
+            display: none; 
+        }
+
+        &__logo p {
+            @include font(20px, null, null,null, null);
+        }
+    }
+
+}
+@media (max-width: 425px) {
+    .container {
+        padding: 0 15px;
+    }
+
+   
+    .nav {
+        padding: 15px 10px;
+
+        &__logo p {
+            @include font(18px, null, null,null, null);
+        }
+
+        &__options {
+            gap: 15px;
+        }
+
+        &__icon {
+            width: 20px;
+            height: 20px;
+        }
+    }
+
+    
+}
+
+

@@ -1,0 +1,257 @@
+.products {
+    background-color: $white;
+    padding: 0px 100px;
+
+    &__header {
+       
+        margin-bottom: 70px;
+    }
+
+    &__title {
+        @include font(56px, 500, 70px,null, null);
+        color: $black;
+        margin-bottom: 19px;
+    }
+
+    &__text{
+        display: flex;
+        justify-content: space-between;
+    }
+    &__subtitle {
+        @include font(20px, 400, 32px,null, null);
+        color: $text-sm;
+        max-width: 700px;
+        
+    }
+
+    &__cards {
+        display: flex;
+        gap: 40px;
+    }
+
+    &__link {
+        @include font(24px, 500, 30px,null, null);
+        color: $btn;
+        
+        a {
+            color: $text;
+        }
+        
+        img {
+            margin-left: 8px;
+            
+            
+        }
+    }
+}
+
+.product-card {
+    background-color: $white;
+    border: 1px solid $border;
+
+    &__image {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+
+        img {
+            width: 100%;
+            height: 484px;
+            object-fit: cover;
+        }
+    }
+
+    &__content {
+        padding: 20px 32px;
+    }
+
+    &__title {
+        @include font(40px, 500, 60px,null, null);
+        color: $black;
+        margin-bottom: 18px;
+    }
+
+    &__description {
+        @include font(20px, 400, 32px,null, null);
+        color: $text-sm;
+        margin-bottom: 46px;
+    }
+
+    &__footer {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        flex-wrap: wrap;
+        padding-bottom: 12px;
+    }
+
+    &__btn {
+        @include font(18px, 500, 24px,null, null);
+        padding:15px 32px;
+        margin-right: 11px;
+        border: none;
+        cursor: pointer;
+        &:hover {
+                opacity: 0.9;
+            }
+       
+        &:first-child {
+            background-color: $btn;
+            color: $white;
+        }
+
+        &:nth-child(2) {
+            background-color: $white;
+            color: $btn;
+            border: 1px solid $border;
+        }
+       
+    }
+
+    &__price {
+        @include font(30px, 500, 32px,null, null);
+        color: $btn;
+        margin-left: auto;
+    }
+}
+
+@media (max-width: 1024px) {
+
+    .products {
+        padding: 60px 20px;
+
+        &__title {
+            @include font(42px, null, 56px,null, null);
+        }
+
+        &__text {
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        &__cards {
+            flex-direction: column;
+            gap: 30px;
+        }
+    }
+
+    
+}
+
+@media (max-width: 768px) {
+    
+    .products {
+        padding: 40px 15px;
+
+        &__header {
+            margin-bottom: 40px;
+        }
+
+        &__title {
+            @include font(32px, null, 42px,null, null);
+        }
+
+        &__subtitle {
+            @include font(16px, null, 24px,null, null);
+        }
+
+        &__link {
+            font-size: 18px;
+        }
+    }
+
+    .product-card {
+        &__content {
+            padding: 15px 20px;
+        }
+
+        &__title {
+            @include font(28px, null, 36px,null, null);
+        }
+
+        &__description {
+            @include font(16px, null, 24px,null, null);
+            margin-bottom: 30px;
+        }
+
+        &__btn {
+            font-size: 14px;
+            padding: 12px 24px;
+        }
+
+        &__price {
+            font-size: 24px;
+        }
+    }
+
+    
+}
+
+@media (max-width: 425px) {
+    
+    .products {
+        padding: 30px 10px;
+
+        &__header {
+            margin-bottom: 30px;
+        }
+
+        &__title {
+            @include font(24px, null, 32px,null, null);
+            margin-bottom: 15px;
+        }
+
+        &__subtitle {
+            @include font(14px, null, 20px,null, null);
+        }
+
+        &__link {
+            font-size: 14px;
+        }
+    }
+
+    .product-card {
+        &__image img {
+            height: 300px;
+        }
+
+        &__content {
+            padding: 15px;
+        }
+
+        &__title {
+            @include font(20px, null, 28px,null, null);
+            margin-bottom: 12px;
+        }
+
+        &__description {
+            @include font(14px, null, 20px,null, null);
+            margin-bottom: 20px;
+        }
+
+        &__footer {
+            flex-direction: column;
+            align-items: stretch;
+            gap: 10px;
+        }
+
+        &__btn {
+            width: 100%;
+            font-size: 14px;
+            padding: 12px;
+        }
+
+        &__price {
+            font-size: 20px;
+            margin-left: 0;
+            text-align: center;
+        }
+    }
+
+    
+}
+
+
